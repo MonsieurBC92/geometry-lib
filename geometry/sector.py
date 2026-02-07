@@ -19,6 +19,11 @@ class Sector:
         self.circle = circle
         self.angle = angle
 
+    @property
+    def radius(self) -> float:
+        return self.circle.radius
+
+    
     def arc_length(self) -> float:
         return self.circle.arc_length(self.angle)
 

@@ -22,6 +22,10 @@ class Hemisphere(Sphere):
         self.closed = closed
 
     @property
+    def radius(self) -> float:
+        return self.circle.radius
+    
+    @property
     def surface_area(self) -> float:
         if self.closed:
             return 3 * math.pi * self.circle.radius**2

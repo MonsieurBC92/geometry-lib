@@ -15,6 +15,10 @@ class Sphere:
         self.circle = circle
 
     @property
+    def radius(self) -> float:
+        return self.circle.radius
+
+    @property
     def surface_area(self) -> float:
         return 4 * math.pi * self.circle.radius**2
 

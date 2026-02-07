@@ -42,6 +42,10 @@ class Cone:
         return math.pi * self.circle.radius * self.slant_height
 
     @property
+    def radius(self) -> float:
+        return self.circle.radius
+    
+    @property
     def volume(self) -> float:
         return (math.pi * self.circle.radius**2 *self.height) / 3
 

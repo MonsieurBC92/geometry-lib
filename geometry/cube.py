@@ -13,6 +13,10 @@ class Cube:
         self.square = square
         
     @property
+    def side(self) -> float:
+        return self.square.side
+    
+    @property
     def surface_area(self) -> float:
         return self.square.area * 6
 

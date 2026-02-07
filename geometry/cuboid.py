@@ -21,6 +21,14 @@ class Cuboid:
         self.height = height
 
     @property
+    def length(self) -> float:
+        return self.rectangle.length
+
+    @property
+    def width(self) -> float:
+        return self.rectangle.width
+
+    @property
     def volume(self) -> float:
         return self.rectangle.area * self.height
 

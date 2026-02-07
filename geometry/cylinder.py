@@ -25,6 +25,10 @@ class Cylinder:
         self.closed = closed
 
     @property
+    def radius(self) -> float:
+        return self.circle.radius
+    
+    @property
     def surface_area(self) -> float:
         """
         Surface area of cylinder (open or closed)
