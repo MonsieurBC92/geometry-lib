@@ -19,3 +19,5 @@ type hints, and documentation.
 
 ## Status
 Initial stable release (core geometry).
+
+## usage examples
