@@ -135,3 +135,31 @@ class JohnsonSquarePyramid:
             f"Johnson Solid height={self.height:.2f}, slant height={self.slant_height:.2f} | "
             f"Surface area={self.surface_area:.2f} , volume={self.volume:.2f}"
         )
+
+class RegularTetrahedron:
+    """
+    Represents a regular tetrahedron (triangular pyramid)
+    defined by a single side length
+
+    Provides surface area and volume calculations.
+    """
+    def __init__(self, side: float):
+
+        if side <= 0:
+            raise ValueError("Side length must be positive")
+            
+        self.side = side
+
+    @property
+    def surface_area(self) -> float:
+        return self.side**2 * (math.sqrt(3))
+
+    @property
+    def volume(self) -> float:
+        return (self.side**3) / (6 * math.sqrt(2))
+
+    def __str__(self) -> str:
+        return (
+            f"Regular Tetrahedron of side={self.side:.2f} | "
+            f"Surface area={self.surface_area:.2f}, volume={self.volume:.2f}"
+        )
