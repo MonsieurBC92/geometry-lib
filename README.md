@@ -10,6 +10,7 @@ type hints, and documentation.
 - Cubes and cuboids
 - Cylinders, cones, spheres, hemispheres
 - Pyramids and frustums
+- Prisms
 
 ## Design Philosophy
 - Composition over inheritance
