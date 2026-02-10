@@ -59,6 +59,10 @@ class Triangle:
 
         s = (self.a + self.b + self.c) / 2
         return math.sqrt(s * (s - self.a) * (s - self.b) * (s - self.c))
+    
+    @property
+    def perimeter(self) -> float:
+        return self.a + self.b + self.c
 
     def __str__(self) -> str:
         right = self.right_angle_check()
